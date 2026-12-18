@@ -8,4 +8,4 @@ authors = ["Alan Thompson"]
 [dependencies]
 clap = { version = "4.6.6", features = ["derive"] }
 ariadne = "0.6"
-inkwell = { version="0.9", features=["llvm22-1"] }
+inkwell = { version="0.11.0", features=["llvm23-1"] }

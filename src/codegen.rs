@@ -32,7 +32,7 @@ use inkwell::{
 };
 
 const CLANG: &str       = "clang";
-const CLANG_VER: &str   = "clang-22";
+const CLANG_VER: &str   = "clang-23";
 
 impl From<BuilderError> for HypercError {
     fn from(value: BuilderError) -> Self {
@@ -1185,10 +1185,10 @@ impl <'ctx>Codegen<'ctx> {
     }
 
     fn get_clang(&self) -> Result<String, HypercError> {
-        let mut clang_22 = Command::new(CLANG_VER);
-        clang_22.arg("--version");
-        clang_22.stdout(Stdio::null());
-        match clang_22.status() {
+        let mut clang_23 = Command::new(CLANG_VER);
+        clang_23.arg("--version");
+        clang_23.stdout(Stdio::null());
+        match clang_23.status() {
             Ok(status)   => {
                 if !status.success() {
                     Err(HypercError::BuildError {

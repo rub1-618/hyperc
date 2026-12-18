@@ -28,15 +28,15 @@ jobs:
           sudo apt-get update
           wget https://apt.llvm.org/llvm.sh
           chmod +x ./llvm.sh
-          sudo ./llvm.sh 22
+          sudo ./llvm.sh 23
 
-          sudo apt-get install -y llvm-22-dev libpolly-22-dev clang-22 libzstd-dev
+          sudo apt-get install -y llvm-23-dev libpolly-23-dev clang-23 libzstd-dev
 
       - name: Dependencies check
         run: |
           ls /usr/lib | grep llvm
           clang --version
-          clang-22 --version
+          clang-23 --version
 
       - name: Test
         run: cargo test --release
