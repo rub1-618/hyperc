@@ -20,8 +20,8 @@ It compiles `.hr` source files to native machine code using LLVM and Clang.
 To build hyperc from source, you need:
 
 - [Rust](https://www.rust-lang.org/tools/install) with Cargo
-- LLVM 22 development libraries
-- Clang 22
+- LLVM 23 development libraries
+- Clang 23
 - A C/C++ toolchain and the system libraries required by LLVM
 
 The exact package names and installation steps depend on your operating system.
@@ -195,7 +195,7 @@ hyperc is written in Rust and uses:
 - [Ariadne](https://crates.io/crates/ariadne) for diagnostic reporting
 - [Inkwell](https://crates.io/crates/inkwell) for LLVM bindings
 
-The compiler is configured to use LLVM 22 through Inkwell.
+The compiler is configured to use LLVM 23 through Inkwell.
 
 ## Contributing and testing
 
